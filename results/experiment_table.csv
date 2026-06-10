@@ -1,0 +1,3 @@
+﻿model,max_length,epochs,batch_size,valid_batch_size,grad_accum_steps,swap_aug,feature_fusion,calibration,valid_log_loss,calibrated_log_loss,best_calibrated_valid_log_loss,accuracy,notes
+tfidf_logistic_regression,N/A,N/A,N/A,N/A,N/A,false,false,false,1.1502096092037957,N/A,N/A,0.37900139178844816,CPU baseline with TF-IDF unigram and bigram features
+deberta-v3-base,512,2,1,2,16,true,true,true,1.0858237935778916,1.0530557445859487,1.037782,N/A,Full GPU training on RTX 3090
