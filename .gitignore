@@ -1,0 +1,64 @@
+# =========================
+# Secrets / API keys
+# =========================
+kaggle.json
+.kaggle/
+.env
+*.key
+*.pem
+*.token
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+.venv/
+llm_pref/
+
+# =========================
+# Large model checkpoints
+# =========================
+*.pt
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+checkpoints/
+models/
+
+# =========================
+# Kaggle data files
+# =========================
+train.csv
+test.csv
+sample_submission.csv
+*.parquet
+
+# =========================
+# Temporary outputs
+# =========================
+outputs/
+wandb/
+runs/
+lightning_logs/
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+# Local data and serialized models
+data/
+*.joblib
+*.zip
